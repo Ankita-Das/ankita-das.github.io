@@ -1,0 +1,12 @@
+<script>
+  // Runs in <head>, before the page is drawn, so dark mode doesn't flash white.
+  // Uses the visitor's saved choice, otherwise their system preference.
+  (function () {
+    var theme;
+    try { theme = localStorage.getItem('theme'); } catch (e) {}
+    if (theme !== 'dark' && theme !== 'light') {
+      theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>

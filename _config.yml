@@ -9,7 +9,7 @@ name: Ankita Das
 description: Learning and Simplifying
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
-avatar: ./images/definition-images/Ankita-das.jpg
+avatar: /images/definition-images/Ankita-das.jpg
 
 #
 # Flags below are optional

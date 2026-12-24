@@ -1,0 +1,77 @@
+//
+// DARK THEME
+// Active when <html data-theme="dark"> is set (see _includes/theme-init.html)
+//
+
+$darkBg: #181a1b;
+$darkSurface: #242729;
+$darkBorder: #3a3e41;
+$darkText: #d6d6d6;
+$darkHeading: #f0f0f0;
+$darkMuted: #a0a0a0;
+$darkLink: #6cb0f0;
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  body {
+    background: $darkBg;
+    color: $darkText;
+  }
+
+  h1, h2, h3, h5, h6, .site-name {
+    color: $darkHeading;
+  }
+
+  h4, .date, .site-description, .post blockquote {
+    color: $darkMuted;
+  }
+
+  a, a:hover, a:active {
+    color: $darkLink;
+  }
+
+  h1 a, h1 a:hover, h1 a:active {
+    color: inherit;
+  }
+
+  nav a, .theme-toggle {
+    color: $darkText;
+
+    @include mobile {
+      color: $darkLink;
+    }
+  }
+
+  .masthead, .posts > .post {
+    border-color: $darkBorder;
+  }
+
+  .wrapper-footer {
+    background-color: $darkSurface;
+    border-color: $darkBorder;
+  }
+
+  .highlight {
+    background-color: $darkSurface;
+    border-color: $darkBorder;
+  }
+
+  .highlight .nx {
+    color: #93A1A1;
+  }
+
+  // The GitHub and email icons are dark gray, so lighten them
+  .svg-icon.github, .svg-icon.email {
+    filter: invert(1);
+  }
+
+  ::-moz-selection {
+    color: $white;
+    background: #44617d;
+  }
+  ::selection {
+    color: $white;
+    background: #44617d;
+  }
+}

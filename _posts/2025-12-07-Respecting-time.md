@@ -1,4 +1,7 @@
-Learning to Respect Time
+---
+layout: post
+title: Learning to Respect Time
+---
 
 One of the hardest pills I’ve had to swallow and one of the most important lessons I’ve learned is that time is limited. Your day needs to be planned. You can’t just sit around waiting for your brain or your thoughts to align perfectly so you can produce your best ideas or work.
 

@@ -1,0 +1,24 @@
+<button type="button" class="theme-toggle" id="theme-toggle" hidden>Dark</button>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('theme-toggle');
+
+    function update() {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'Light' : 'Dark';
+      button.textContent = next;
+      button.setAttribute('aria-label', next + ' theme');
+      button.title = 'Switch to ' + next.toLowerCase() + ' theme';
+    }
+
+    button.addEventListener('click', function () {
+      var theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', theme);
+      try { localStorage.setItem('theme', theme); } catch (e) {}
+      update();
+    });
+
+    update();
+    button.hidden = false;
+  })();
+</script>
