@@ -18,7 +18,7 @@ html {
 }
 
 body {
-	background: $white;
+	background: $offWhite;
   font: 18px/1.4 $helvetica;
   color: $darkGray;
 }
@@ -69,11 +69,11 @@ p {
 }
 
 a {
-  color: $blue;
+  color: $pink;
   text-decoration: none;
 	cursor: pointer;
   &:hover, &:active {
-    color: $blue;
+    color: $pink;
   }
 }
 
@@ -123,11 +123,11 @@ img {
 // Specify the color of the selection
 ::-moz-selection {
   color: $black;
-  background: $lightGray;
+  background: $lightPink;
 }
 ::selection {
   color: $black;
-  background: $lightGray;
+  background: $lightPink;
 }
 
 // Nicolas Gallagher's micro clearfix hack
@@ -156,7 +156,7 @@ img {
 
 .masthead {
   padding: 20px 0;
-  border-bottom: 1px solid $lightGray;
+  border-bottom: 1px solid $borderPink;
 
   @include mobile {
     text-align: center;
@@ -232,7 +232,7 @@ nav {
 
     @include mobile {
       margin: 0 10px;
-      color: $blue;
+      color: $pink;
     }
   }
 }
@@ -250,7 +250,7 @@ nav {
 
   @include mobile {
     margin: 0 10px;
-    color: $blue;
+    color: $pink;
   }
 }
 
@@ -260,7 +260,7 @@ nav {
 
 .posts > .post {
   padding-bottom: 2em;
-  border-bottom: 1px solid $lightGray;
+  border-bottom: 1px solid $borderPink;
 }
 
 .posts > .post:last-child {
@@ -290,9 +290,9 @@ nav {
 
 .wrapper-footer {
   margin-top: 50px;
-  border-top: 1px solid #ddd;
-  border-bottom: 1px solid #ddd;
-  background-color: $lightGray;
+  border-top: 1px solid $borderPink;
+  border-bottom: 1px solid $borderPink;
+  background-color: $lightPink;
 }
 
 footer {
