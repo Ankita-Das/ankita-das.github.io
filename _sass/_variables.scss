@@ -4,10 +4,10 @@
 //
 
 // Colors
-$pink: #b8326b;
-$lightPink: #fbe6ec;
-$borderPink: #f1cfd9;
-$offWhite: #fdf9f6;
+$pink: #c2256b;
+$lightPink: #fde3ec;
+$borderPink: #f5bfd1;
+$offWhite: #fff8f6;
 
 // Grays
 $black: #000;
@@ -17,9 +17,9 @@ $gray: #666;
 $white: #fff;
 
 // Font stacks
-$helvetica: Helvetica, Arial, sans-serif;
-$helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
-$georgia: Georgia, serif;
+// Loaded from Google Fonts in _layouts/default.html
+$bodyFont: "Quicksand", Helvetica, Arial, sans-serif;
+$scriptFont: "Dancing Script", "Brush Script MT", cursive;
 
 // Mobile breakpoints
 @mixin mobile {

@@ -3,12 +3,12 @@
 // Active when <html data-theme="dark"> is set (see _includes/theme-init.html)
 //
 
-$darkBg: #181a1b;
-$darkSurface: #242729;
-$darkBorder: #3a3e41;
-$darkText: #d6d6d6;
-$darkHeading: #f0f0f0;
-$darkMuted: #a0a0a0;
+$darkBg: #231a21;
+$darkSurface: #35252f;
+$darkBorder: #5a3d4d;
+$darkText: #e6dae0;
+$darkHeading: #fbeaf1;
+$darkMuted: #b8a3ae;
 $darkLink: #f29bbb;
 
 html[data-theme="dark"] {
@@ -19,8 +19,12 @@ html[data-theme="dark"] {
     color: $darkText;
   }
 
-  h1, h2, h3, h5, h6, .site-name {
+  h1, h2, h3, h5, h6 {
     color: $darkHeading;
+  }
+
+  .site-name {
+    color: $darkLink;
   }
 
   h4, .date, .site-description, .post blockquote {
@@ -45,6 +49,25 @@ html[data-theme="dark"] {
 
   .masthead, .posts > .post {
     border-color: $darkBorder;
+  }
+
+  .posts > .post:after {
+    background: $darkBg;
+    color: $darkLink;
+  }
+
+  .post .read-more {
+    background: $darkSurface;
+
+    &:hover {
+      background: $darkLink;
+      color: $darkBg;
+    }
+  }
+
+  .site-avatar img {
+    border-color: $darkBg;
+    box-shadow: 0 0 0 3px $darkLink;
   }
 
   .wrapper-footer {
