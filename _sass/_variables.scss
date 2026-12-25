@@ -4,22 +4,28 @@
 //
 
 // Colors
-$pink: #c2256b;
-$lightPink: #fde3ec;
-$borderPink: #f5bfd1;
-$offWhite: #fff8f6;
+$accent: #8a4b12;      // links, buttons, site name
+$accentLight: #f7dfa6; // golden button and footer background
+$border: #dfb766;
+$pageBg: #fdf6e8;
+$leaf: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c27a1a' d='M21 3C10 3 4 7 4 14c0 1.500.3 2.700.9 3.700C7 13 11 9.500 16 8c-5 2.800-8.700 6.700-11.500 13l1.800.8c.5-1.200 1-2.200 1.600-3.200C16 20 21 14 21 3z'/%3E%3C/svg%3E");
 
-// Grays
+// Text browns
 $black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
+$darkerGray: #3b2314;
+$darkGray: #46331f;
+$gray: #75604a;
 $white: #fff;
 
 // Font stacks
 // Loaded from Google Fonts in _layouts/default.html
 $bodyFont: "Quicksand", Helvetica, Arial, sans-serif;
 $scriptFont: "Dancing Script", "Brush Script MT", cursive;
+
+// Divider line with a gap in the middle for the leaf
+@mixin leaf-divider($color) {
+  border-image: linear-gradient(to right, $color calc(50% - 22px), transparent calc(50% - 22px), transparent calc(50% + 22px), $color calc(50% + 22px)) 1;
+}
 
 // Mobile breakpoints
 @mixin mobile {

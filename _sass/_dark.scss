@@ -3,19 +3,20 @@
 // Active when <html data-theme="dark"> is set (see _includes/theme-init.html)
 //
 
-$darkBg: #231a21;
-$darkSurface: #35252f;
-$darkBorder: #5a3d4d;
-$darkText: #e6dae0;
-$darkHeading: #fbeaf1;
-$darkMuted: #b8a3ae;
-$darkLink: #f29bbb;
+$darkBg: #211811;
+$darkSurface: #3a2a1a;
+$darkBorder: #5f4529;
+$darkText: #eaddc9;
+$darkHeading: #f8e8cb;
+$darkMuted: #b9a58c;
+$darkLink: #e9b44c;
+$darkLeaf: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e9b44c' d='M21 3C10 3 4 7 4 14c0 1.500.3 2.700.9 3.700C7 13 11 9.500 16 8c-5 2.800-8.700 6.700-11.500 13l1.800.8c.5-1.200 1-2.200 1.600-3.200C16 20 21 14 21 3z'/%3E%3C/svg%3E");
 
 html[data-theme="dark"] {
   color-scheme: dark;
 
   body {
-    background: $darkBg;
+    background-color: $darkBg;
     color: $darkText;
   }
 
@@ -51,9 +52,12 @@ html[data-theme="dark"] {
     border-color: $darkBorder;
   }
 
+  .posts > .post {
+    @include leaf-divider($darkBorder);
+  }
+
   .posts > .post:after {
-    background: $darkBg;
-    color: $darkLink;
+    background-image: $darkLeaf;
   }
 
   .post .read-more {
@@ -91,10 +95,10 @@ html[data-theme="dark"] {
 
   ::-moz-selection {
     color: $white;
-    background: #7d4459;
+    background: #7a5420;
   }
   ::selection {
     color: $white;
-    background: #7d4459;
+    background: #7a5420;
   }
 }
